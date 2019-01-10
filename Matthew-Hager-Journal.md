@@ -13,4 +13,9 @@ Created journal and updated initial progress steps.
 ### 01/10/19 (0.5 hours)
 Setup Linux Bash on my windows machine. Researched options with group to develop on iOS.
 
+### 01/10/19 (_._ hours)
+Worked on and completed Git-Bootcamp.
+
+
+
 # Total: 1.5 hours
