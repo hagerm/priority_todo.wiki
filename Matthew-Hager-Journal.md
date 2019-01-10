@@ -10,4 +10,7 @@ Added Jacob as a collaborator in GitHub.
 ### 01/10/19 (0.5 hours)
 Created journal and updated initial progress steps.
 
+### 01/10/19 (0.5 hours)
+Setup Linux Bash on my windows machine. Researched options with group to develop on iOS.
+
 # Total: 1.5 hours
