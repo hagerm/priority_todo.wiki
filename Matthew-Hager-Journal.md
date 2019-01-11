@@ -14,8 +14,9 @@ Created journal and updated initial progress steps.
 Setup Linux Bash on my windows machine. Researched options with group to develop on iOS.
 
 ### 01/10/19 (0.25 hours)
-Worked on Git-Bootcamp.
+Worked on setting up Git-Bootcamp.
 
-## 01/11/19 (_._ hours)
+### 01/11/19 (1.25 hours)
+Debugging use of SSH for Git-Bootcamp using a Linux Subsystem on Windows. It's getting closer, but to no luck. I will have to use EOS for anything that will requite Git.
 
 # Total: 1.5 hours
