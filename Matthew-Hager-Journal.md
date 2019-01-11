@@ -17,7 +17,7 @@ Setup Linux Bash on my windows machine. Researched options with group to develop
 Worked on setting up Git-Bootcamp.
 
 ### 01/11/19 (1.25 hours)
-Debugging use of SSH for Git-Bootcamp using a Linux Subsystem on Windows. It's getting closer, but to no luck. I will have to use EOS for anything that will requite Git.
+Debugging use of SSH for Git-Bootcamp using a Linux Subsystem on Windows. Windows is getting closer to this capability, but it is not there yet. I will have to use EOS for anything that will requite Git and SSH.
 
 ### 01/11/19 (1.0 hour)
 Completion of Git-Bootcamp using EOS SSH.
