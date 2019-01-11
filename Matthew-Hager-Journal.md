@@ -19,4 +19,8 @@ Worked on setting up Git-Bootcamp.
 ### 01/11/19 (1.25 hours)
 Debugging use of SSH for Git-Bootcamp using a Linux Subsystem on Windows. It's getting closer, but to no luck. I will have to use EOS for anything that will requite Git.
 
+### 01/11/19
+Completion of Git-Bootcamp using EOS SSH.
+![Matthew Hager Git-Bootcamp Completion image](https://github.com/hagerm/priority_todo/blob/master/Git-Bootcamp%20proof.JPG)
+
 # Total: 1.5 hours
