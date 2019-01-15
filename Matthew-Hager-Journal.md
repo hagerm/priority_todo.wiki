@@ -23,5 +23,11 @@ Debugging use of SSH for Git-Bootcamp using a Linux Subsystem on Windows. Window
 Completion of Git-Bootcamp using EOS SSH.
 ![Matthew Hager Git-Bootcamp Completion image](https://github.com/hagerm/priority_todo/blob/master/Git-Bootcamp%20proof.JPG)
 
+### 01/15/19 (1.0 hour)
+Installed and experimented with some Android Apps to get a rough idea of inner workings.
+
+### 01.15.19 ()
+Meeting with Sponsor. Discussed 
+
 # Total: 3.5 hours
 (Does not include time spent in lecture or travel time)
