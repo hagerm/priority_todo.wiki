@@ -1,3 +1,5 @@
+[//]: # (This is a comment)
+
 # Team Description
 ### Technical Strengths by Member
 **Jacob:** 
