@@ -37,7 +37,7 @@ Installed and experimented with some Android Apps to get a rough idea of inner w
 
 ### 01/15/19 ()
 [//]: # (Running total: .)
-Meeting with Sponsor. Discussed GitHub privacy, and initial features desired in the final product.
+Meeting with Sponsor. Discussed GitHub privacy, and initial features desired in the final product. After the meeting the team worked on prospectus together.
 
 # Total: 6 hours
 (Does not include time spent in lecture or travel time)
