@@ -5,4 +5,14 @@ CIS 467
 Met with group and discussed possible meeting dates/times with our sponsor and possible solutions for creating the IOS version of the app from our Windows Machines since a MacOS is required for programming apps in Swift.
 
 --1/10/19 10:00-11:00pm--
-Installed VirtualBox, found a MacOS Sierra disc image and configured it with my VM.
+Installed VirtualBox, found a MacOS High Sierra disc image and configured it with my VM. As well as added Xcode for IOS Development.
+
+--1/13/19 6:00-7:30--
+Installed and configured Flutter on my personal Machine.
+Created a basic App to test IDE's and phone compatibility
+
+--1/15/19 5:00-7:00 and 7:30-9:30pm--
+Had a Google Hangout call with our Sponsor, discussed project details and platforms, and worked with group on Prospectus.
+Finished the Github reading sections
+
+THIS CERTIFIES THAT I HAVE COMPLETED THE ASSIGNED GIT READING/EXERCISES
