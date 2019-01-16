@@ -35,9 +35,13 @@ Completion of Git-Bootcamp using EOS SSH.
 [//]: # (Running total: 6.0)
 Installed and experimented with some Android Apps to get a rough idea of inner workings. Also created the Prospectus on the Wiki.
 
-### 01/15/19 ()
-[//]: # (Running total: .)
+### 01/15/19 (2.25)
+[//]: # (Running total: 8.25)
 Meeting with Sponsor. Discussed GitHub privacy, and initial features desired in the final product. After the meeting the team worked on prospectus together.
 
-# Total: 6 hours
+### 01/__/19 ()
+[//]: # (Running total: )
+
+
+# Total: 8.25 hours
 (Does not include time spent in lecture or travel time)
