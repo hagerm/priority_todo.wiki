@@ -11,8 +11,7 @@ Installed VirtualBox, found a MacOS High Sierra disc image and configured it wit
 Installed and configured Flutter on my personal Machine.
 Created a basic App to test IDE's and phone compatibility
 
---1/15/19 5:00-7:00 and 7:30-9:30pm--
-Had a Google Hangout call with our Sponsor, discussed project details and platforms, and worked with group on Prospectus.
-Finished the Github reading sections
+--1/15/19 5:00-7:00 and 8:00-9:30pm--
+Had a Google Hangout call with our Sponsor to discuss project details and platforms, worked with group on Prospectus, and finished the Github reading sections
 
 THIS CERTIFIES THAT I HAVE COMPLETED THE ASSIGNED GIT READING/EXERCISES
