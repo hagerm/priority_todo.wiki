@@ -1,6 +1,12 @@
 ### 1/10/2019
 Completion of git boot camp
 ![completion_Image](https://github.com/hagerm/priority_todo/blob/master/Screenshot%20from%202019-01-10%2008-20-41.png)
-### 1/13/18 (2.0 hours)
+### 1/13/19 (2.0 hours)
 Adding some time for working through the git boot camp.
+
+### 1/15/19 (3.0 hours)
+Had a google hangout call with our sponsor and started our prospectus
+
+### 1/17/19 (1.0 hours)
+This certifies that I have completed the assigned git reading / exercises.
 
