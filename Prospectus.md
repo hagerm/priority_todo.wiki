@@ -36,11 +36,19 @@ A To-Do list is not a new concept, they have been around for ages. Benjamin Fran
 
 
 # Relevant Ethical Practices
-1.03: Approve software only if they have a well-founded belief that it is safe, meets specifications, passes appropriate tests, and does not diminish quality of life, diminish privacy or harm the environment. The ultimate effect of the work should be to the public good.
-2.06: Identify, document, collect evidence and report to the client or the employer promptly if, in their opinion, a project is likely to fail, to prove too expensive, to violate intellectual property law, or otherwise to be problematic.
-3.09: Ensure realistic quantitative estimates of cost, scheduling, personnel, quality and outcomes on any project on which they work or propose to work and provide an uncertainty assessment of these estimates.
-3.10: Ensure adequate testing, debugging, and review of software and related documents on which they work.
-6.08: Take responsibility for detecting, correcting, and reporting errors in software and associated documents on which they work.
-7.04: Review the work of others in an objective, candid, and properly-documented way.
-7.08:  In situations outside of their own areas of competence, call upon the opinions of other professionals who have competence in that area.
-8.04: Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
+**1.03:** Approve software only if they have a well-founded belief that it is safe, meets specifications, passes appropriate tests, and does not diminish quality of life, diminish privacy or harm the environment. The ultimate effect of the work should be to the public good.
+
+**2.06:** Identify, document, collect evidence and report to the client or the employer promptly if, in their opinion, a project is likely to fail, to prove too expensive, to violate intellectual property law, or otherwise to be problematic.
+
+**3.09:** Ensure realistic quantitative estimates of cost, scheduling, personnel, quality and outcomes on any project on which they work or propose to work and provide an uncertainty assessment of these estimates.
+
+**3.10:** Ensure adequate testing, debugging, and review of software and related documents on which 
+they work.
+
+**6.08:** Take responsibility for detecting, correcting, and reporting errors in software and associated documents on which they work.
+
+**7.04:** Review the work of others in an objective, candid, and properly-documented way.
+
+**7.08:** In situations outside of their own areas of competence, call upon the opinions of other professionals who have competence in that area.
+
+**8.04:** Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
