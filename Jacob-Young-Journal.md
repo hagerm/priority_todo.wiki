@@ -28,4 +28,7 @@ ________________________________________________________________________________
 **--1/15/19 8:00-9:30pm--**
 Team worked on our prospectus and discussed details of our app over Google Hangout
 
+__________________________________________________________________________________________________________________________
 
+**--1/18/19 9:00-11:00--**
+Familiarized myself with Dart and the Flutter framework by following a start-up tutorial online. Created a very basic To-Do type app. (Debugging on my Galaxy)
