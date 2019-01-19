@@ -13,13 +13,13 @@ Installed VirtualBox, found a MacOS High Sierra disc image and configured it wit
 
 __________________________________________________________________________________________________________________________
 
-**--1/13/19 6:00-7:30--**
+**--1/13/19 6:00-7:30pm--**
 Installed and configured Flutter on my Laptop.
 Created a basic App to test Flutter and to check the compatibility of testing with non-emulated phones.
 
 __________________________________________________________________________________________________________________________
 
-**--1/15/19 5:00-7:00--**
+**--1/15/19 5:00-7:00pm--**
 THIS CERTIFIES THAT I HAVE COMPLETED THE ASSIGNED GIT READING/EXERCISES
 Had a Google Hangout call with our Sponsor to discuss project details and platforms, as well as an in person meeting.
 
@@ -30,5 +30,5 @@ Team worked on our prospectus and discussed details of our app over Google Hango
 
 __________________________________________________________________________________________________________________________
 
-**--1/18/19 9:00-11:00--**
+**--1/18/19 9:00-11:00pm--**
 Familiarized myself with Dart and the Flutter framework by following a start-up tutorial online. Created a very basic To-Do type app. (Debugging on my Galaxy)
