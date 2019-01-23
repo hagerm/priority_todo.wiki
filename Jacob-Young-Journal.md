@@ -19,7 +19,7 @@ Created a basic App to test Flutter and to check the compatibility of testing wi
 
 __________________________________________________________________________________________________________________________
 
-**--1/15/19 5:00-7:00pm--**
+**--1/15/19 5:00-6:00pm--**
 THIS CERTIFIES THAT I HAVE COMPLETED THE ASSIGNED GIT READING/EXERCISES
 Had a Google Hangout call with our Sponsor to discuss project details and platforms, as well as an in person meeting.
 
