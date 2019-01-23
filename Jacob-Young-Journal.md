@@ -13,7 +13,7 @@ Installed VirtualBox, found a MacOS High Sierra disc image and configured it wit
 
 __________________________________________________________________________________________________________________________
 
-**--1/13/19 6:00-7:30pm--**
+**--1/13/19 6:00-6:30pm--**
 Installed and configured Flutter on my Laptop.
 Created a basic App to test Flutter and to check the compatibility of testing with non-emulated phones.
 
