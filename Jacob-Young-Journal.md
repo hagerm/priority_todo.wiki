@@ -32,3 +32,6 @@ ________________________________________________________________________________
 
 **--1/18/19 9:00-11:00pm--**
 Familiarized myself with Dart and the Flutter framework by following a start-up tutorial online. Created a very basic To-Do type app. (Debugging on my Galaxy)
+
+
+**Total Time: 8.25 hours**
