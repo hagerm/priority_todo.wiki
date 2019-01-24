@@ -34,8 +34,17 @@ Transferred the Prospectus Google Doc to Wiki. Done this way to avoid informatio
 
 >"This certifies that I have completed the assigned git reading / exercises."
 
-### 01/__/19 (_._ hours)
-[//]: # (Running total: 10.0)
+### 01/20/19 (1.0 hours)
+[//]: # (Running total: 11.0)
+Installed Flutter on my home computer made sure I could get it working with some simple examples.
 
-# Total: 10.0 hours
+### 01/21/19 (1.0 hours)
+[//]: # (Running total: 12.0)
+Experimented with Flutter some more and got an example Jacob had found working on my desktop at home.
+
+### 01/24/19 (_._ hours)
+[//]: # (Running total: __.0)
+Created Google Doc and Wiki for Feasibility Study and worked on typing it out.
+
+# Total: 12.0 hours
 (Does not include time spent in lecture or travel time)
