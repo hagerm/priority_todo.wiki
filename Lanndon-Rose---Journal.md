@@ -10,4 +10,4 @@ Had a google hangout call with our sponsor and started our prospectus
 ### 1/17/19 (1.0 hours)
 This certifies that I have completed the assigned git reading / exercises.
 
-### Total hours(6.0)
+# Total hours (6.0)
