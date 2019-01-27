@@ -35,6 +35,7 @@ Familiarized myself with Dart and the Flutter framework by following a start-up 
 
 __________________________________________________________________________________________________________________________
 
-**--1/27/19 
+**--1/25/19 1:00-2:00pm--**
+Rented MacBook **number 0** from the cis department. Updated OS, apps, and changed paths/configured flutter to debug our IOS app.
 
-**Total Time: 8.25 hours**
+**Total Time: 9.25 hours**
