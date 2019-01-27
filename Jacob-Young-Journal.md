@@ -40,7 +40,9 @@ Rented MacBook **number 0** from the CIS department and updated OS, apps, and ch
 
 __________________________________________________________________________________________________________________________
 
-**--1.27.19 3:30-4:30--**
-Worked with Lanndon on our Feasibility Study, also did some research on Flutter and Dart.
+**--1.27.19 3:30-???--**
+Worked with group on our Feasibility Study, also did some research on Flutter and Dart. Working on creating a "task" object using classes in Dart, debugging on my Galaxy s8
 
-**Total Time: 10.25 hours**
+ADD FINISH TIME AND CORRECT TOTAL TIME WHEN FINISHED TODAY
+
+**Total Time: 9.25 hours**
