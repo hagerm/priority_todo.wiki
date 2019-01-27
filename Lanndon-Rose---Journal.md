@@ -10,4 +10,7 @@ Had a google hangout call with our sponsor and started our prospectus
 ### 1/17/19 (1.0 hours)
 This certifies that I have completed the assigned git reading / exercises.
 
-# Total hours (6.0)
+### 1/26/19 (4.0 hours)
+Working with flutter to build a rough app for feasibility report.
+
+# Total hours (10.0)
