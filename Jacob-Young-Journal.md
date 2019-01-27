@@ -4,12 +4,12 @@
 
 
 **--1/10/19 8:30-9:45am--**
-Met with group and discussed possible meeting dates/times with our sponsor and possible solutions for creating the IOS version of the app from our Windows Machines since a Mac hardware is required for building IOS apps.
+Met with group and discussed possible meeting dates/times with our sponsor and possible solutions for creating the iOS version of the app from our Windows Machines since a Mac hardware is required for building iOS apps.
 
 __________________________________________________________________________________________________________________________
 
 **--1/10/19 10:00-11:00pm--**
-Installed VirtualBox, found a MacOS High Sierra disc image and configured it with my VM. As well as added Xcode for possible IOS Development.
+Installed VirtualBox, found a MacOS High Sierra disc image and configured it with my VM. As well as added Xcode for possible iOS Development.
 
 __________________________________________________________________________________________________________________________
 
@@ -36,6 +36,11 @@ Familiarized myself with Dart and the Flutter framework by following a start-up 
 __________________________________________________________________________________________________________________________
 
 **--1/25/19 1:00-2:00pm--**
-Rented MacBook **number 0** from the cis department. Updated OS, apps, and changed paths/configured flutter to debug our IOS app.
+Rented MacBook **number 0** from the CIS department and updated OS, apps, and changed paths/configured flutter to debug our iOS app.
 
-**Total Time: 9.25 hours**
+__________________________________________________________________________________________________________________________
+
+**--1.27.19 3:30-4:30--**
+Worked with Lanndon on our Feasibility Study, also did some research on Flutter and Dart.
+
+**Total Time: 10.25 hours**
