@@ -40,9 +40,10 @@ Rented MacBook **number 0** from the CIS department and updated OS, apps, and ch
 
 __________________________________________________________________________________________________________________________
 
-**--1.27.19 3:30-5:00pm--**
-Worked with group on our Feasibility Study, also did some research on Flutter and Dart. Working on creating a "task" object using classes in Dart, debugging on my Galaxy s8.\n
+**--1.27.19 3:30-4:30pm & 5:30-8:30pm--**
+Worked with group on our Feasibility Study, did some research on Flutter and Dart. Also created a very basic skeleton of our app that creates tasks, adds them to a list, and displays them in a drop-down menu(still throws errors displaying data in drop-down).
+
 
 ADD FINISH TIME AND CORRECT TOTAL TIME WHEN FINISHED TODAY
 
-**Total Time: 9.25 hours**
+**Total Time: 13.25 hours**
