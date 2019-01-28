@@ -13,4 +13,7 @@ This certifies that I have completed the assigned git reading / exercises.
 ### 1/26/19 (4.0 hours)
 Working with flutter to build a rough app for feasibility report.
 
-# Total hours (10.0)
+### 1/27/19 (5.0 hours)
+Worked on feasibility as well as building rough app still.
+
+# Total hours (15.0)
