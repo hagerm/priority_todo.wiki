@@ -1,4 +1,4 @@
-# Team Motorola
+# Team Priority ToDo
 ## Lanndon Rose, Jacob Young, Matthew Hager
 # Overview
 Team Priotity-ToDo
@@ -34,12 +34,13 @@ If your software system has a non-trivial user interface, you should provide wir
 
 
 # Division of Labor
-
+All team members are new to Flutter, Dart, and Mobile Development in general. As such this is a great opportunity for growth. All tasks for development will largely be determined by team member availability and through democratic means. This may present issues with everyone performing mixed functions. As such, communication will be crucial for our decision making. It's likely that as the project progresses our functions will spread out more as Jacob has already done the most work with testing Flutter with IOS specifically, and Lanndon being our main source of contact with our sponsor. Matt primarily worked on the documentation, and everyone has been working to learn, and use Dart and Flutter.
 
 # Work Policies
 
-# Testing Plan
-How will the source code repository be used? How/when will integration happen? What about testing?
+
+# Testing Plans
+Being a mobile app project, most of the testing can be done directly. Typically we would use emulators or manually compile and launch the application directly on an mobile device. The general format for testing will be iterative; add some code, and run to see how it affects the apps looks, performance, etc. Flutter can be powerful for this, and will allow hot reloading which makes it much easier to build out the UI and experiment with changes. This functionality can hot reload active testing while maintaining current state on already running code.
 
 # Initial Sprint Goals
 ### Sprint 1
@@ -47,4 +48,4 @@ How will the source code repository be used? How/when will integration happen? W
 ### Sprint 2
 
 ### Sprint 3
-
+for sprint one I would say basic functionality, sprint 2 would polishing the basics and possibly adding some enhancements and spring 3 polishing enhancement and figuring out the stuff for official deployment
