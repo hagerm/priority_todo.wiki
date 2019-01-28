@@ -1,1 +1,1 @@
-![The Presenation](https://github.com/hagerm/priority_todo/blob/master/Feasibility%20Presentation.pdf)
+[Link to the PDF of the presenation](https://github.com/hagerm/priority_todo/blob/master/Feasibility%20Presentation.pdf).
