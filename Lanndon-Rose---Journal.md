@@ -16,4 +16,7 @@ Working with flutter to build a rough app for feasibility report.
 ### 1/27/19 (5.0 hours)
 Worked on feasibility as well as building rough app still.
 
-# Total hours (15.0)
+### 1/27/19 (4.5 hours)
+Finished up feasibility and presentation
+
+# Total hours (19.5)
