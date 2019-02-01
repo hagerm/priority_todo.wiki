@@ -46,5 +46,6 @@ ________________________________________________________________________________
 
 ### **--1.31.19 3:00-6:30pm & 12:00-1:00am--**
 Familiarized myself with Flutter routes and user input processes. Also created a better app to use as our jumping off point. Added the functionality to add custom Tasks to a global list and edited the app theme to get a smoother look.
+(Need to do some research on keeping the list between sessions)
 
 ### **Total Time: 19.25 hours**
