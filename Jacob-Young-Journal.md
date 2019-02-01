@@ -44,7 +44,7 @@ Worked with group on our Feasibility Study, did some research on Flutter and Dar
 
 __________________________________________________________________________________________________________________________
 
-### **--1.31.19 3:00-5:00pm--**
-Familiarized myself with Flutter routes and user input processes. Also created a better app to use as our jumping off point. 
+### **--1.31.19 3:00-6:30pm--**
+Familiarized myself with Flutter routes and user input processes. Also created a better app to use as our jumping off point. Added the functionality to add custom Tasks to a global list.
 
-### **Total Time: 16.75 hours**
+### **Total Time: 17.25 hours**
